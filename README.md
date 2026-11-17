@@ -3,12 +3,12 @@
 </p>
 
 <h3 align="center">Any industry where business meets technology and the future is being shaped: AI, product, strategy, operations.</h3>
-<p align="center">Graduate programmes &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic</p>
+<p align="center">Graduate programmes &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Learning Dutch</p>
 
 <p align="center">
   <a href="mailto:josephsbeiti@gmail.com?subject=Opportunity%20for%20Joseph"><img src="https://img.shields.io/badge/Email%20me-josephsbeiti%40gmail.com-006039?style=for-the-badge" alt="Email me"></a>
   <a href="https://www.linkedin.com/in/joseph-sbeiti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="Joseph-Sbeiti-CV.pdf"><img src="https://img.shields.io/badge/CV-Download-0E0F0E?style=for-the-badge" alt="Download CV"></a>
+  <a href="joseph_amir_sbeiti.pdf"><img src="https://img.shields.io/badge/CV-Download-0E0F0E?style=for-the-badge" alt="Download CV"></a>
   <a href="https://josephsbeiti.github.io"><img src="https://img.shields.io/badge/Website-Visit-A37E2C?style=for-the-badge" alt="Website"></a>
 </p>
 
@@ -20,7 +20,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 ### Now
 
-**Strategy Consultant in Digital Transformation** at Devoteam Digital Impulse, for Safran. Framing the IT department's 2030 transformation programme with a director, co-designing and co-leading the delivery of 3 AI agents and agentic workflows with engineers, and acting as PMO lead.
+**Digital Transformation Strategy Consultant** at Devoteam Digital Impulse, supporting Safran Aircraft Engines' IT department. Framing the 2030 transformation programme with a director, leading the change management cell (10+ initiatives across the IT department), co-designing and co-leading the delivery of 3 AI agents with engineers, and acting as PMO lead.
 
 
 ### Lab
@@ -37,11 +37,11 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 | When | What |
 |---|---|
-| 2026 – now | Strategy Consultant in Digital Transformation · Devoteam Digital Impulse, for Safran |
+| 2026 – now | Digital Transformation Strategy Consultant · Devoteam Digital Impulse, for Safran Aircraft Engines |
 | 2026 | Master's thesis · Digital transformation for sustainable development in the Global South |
 | 2025 – 2026 | MSc International Business, AI & Data Analytics · NC State University / SKEMA, Raleigh |
-| 2025 | Key Account Manager Assistant · SITA Aero, aviation technology |
-| 2023 | Sales Advisor · Louis Vuitton, Maison Vendôme |
+| 2025 | Key Account Manager Assistant · SITA Aero, aviation & travel technology |
+| 2023 | Sales Advisor · Louis Vuitton, luxury retail |
 | 2021 – 2025 | BBA in Global Management · SKEMA Business School · Promotion President, class of 2025 |
 
 </details>
@@ -54,9 +54,9 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 **AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · K-means clustering · Linear regression · pandas
 
-**Delivery** · PMO · Project management · Process & workflow redesign · Change & AI enablement · Executive reporting
+**Delivery** · PMO · Project management · Process & workflow redesign · Change management & AI enablement · Executive reporting
 
-**People** · Stakeholder management · Cross-functional collaboration · Client relationships · Key account management · English · French · Arabic
+**People** · Stakeholder management · Cross-functional collaboration · Client relationships · Key account management · Sales · English · French · Arabic
 
 </details>
 
