@@ -20,7 +20,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 ### Now
 
-**Digital Transformation Strategy Consultant** at Devoteam Digital Impulse, supporting Safran Aircraft Engines' IT department. Framing the 2030 transformation programme with a director, leading the change management cell (10+ initiatives across the IT department), co-designing and co-leading the delivery of 3 AI agents with engineers, and acting as PMO lead.
+**Digital Transformation Strategy Consultant** at Devoteam Digital Impulse, supporting Safran Aircraft Engines' IT department. Framing the 2030 transformation program with a director, developing the change management strategy for 640+ employees, co-designing and co-leading the delivery of 3 AI agents with engineers, and acting as PMO lead.
 
 
 ### Lab
@@ -40,8 +40,8 @@ Today, the chances you get in life still depend on where you were born. I believ
 | 2026 – now | Digital Transformation Strategy Consultant · Devoteam Digital Impulse, for Safran Aircraft Engines |
 | 2026 | Master's thesis · Digital transformation for sustainable development in the Global South |
 | 2025 – 2026 | MSc International Business, AI & Data Analytics · NC State University / SKEMA, Raleigh |
-| 2025 | Key Account Manager Assistant · SITA Aero, aviation & travel technology |
-| 2023 | Sales Advisor · Louis Vuitton, luxury retail |
+| 2025 | Assistant Key Account Manager · SITA Aero, aviation & travel technology |
+| 2023 | Sales Consultant · Louis Vuitton, luxury retail |
 | 2021 – 2025 | BBA in Global Management · SKEMA Business School · Promotion President, class of 2025 |
 
 </details>
