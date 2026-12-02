@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">Any industry where business meets technology and the future is being shaped: AI, product, strategy, operations.</h3>
-<p align="center">Graduate programmes &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Learning Dutch</p>
+<p align="center">Graduate programmes &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Spanish & German (A2)</p>
 
 <p align="center">
   <a href="mailto:josephsbeiti@gmail.com?subject=Opportunity%20for%20Joseph"><img src="https://img.shields.io/badge/Email%20me-josephsbeiti%40gmail.com-006039?style=for-the-badge" alt="Email me"></a>
@@ -54,7 +54,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 **AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · K-means clustering · Linear regression · pandas
 
-**Delivery** · PMO · Project management · Process & workflow redesign · Change management & AI enablement · Executive reporting
+**Delivery** · PMO · Project management · Agile/Scrum (certified) · Process & workflow redesign · Change management & AI enablement · Executive reporting
 
 **People** · Stakeholder management · Cross-functional collaboration · Client relationships · Key account management · Sales · English · French · Arabic
 
