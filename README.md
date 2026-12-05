@@ -20,7 +20,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 ### Now
 
-**Digital Transformation Strategy Consultant** at Devoteam Digital Impulse, supporting Safran Aircraft Engines' IT department. Framing the 2030 transformation program with a director, developing the change management strategy for 640+ employees, co-designing and co-leading the delivery of 3 AI agents with engineers, and acting as PMO lead.
+**Consultant in Digital Transformation** at Devoteam Digital Impulse, for Safran Aircraft Engines' IT department. Framing and leading the 2030 transformation program, designing 3 AI agents with engineers, developing the change management strategy for 640+ employees, and acting as PMO lead.
 
 
 ### Lab
@@ -37,7 +37,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 | When | What |
 |---|---|
-| 2026 – now | Digital Transformation Strategy Consultant · Devoteam Digital Impulse, for Safran Aircraft Engines |
+| 2026 – now | Consultant in Digital Transformation · Devoteam Digital Impulse, for Safran Aircraft Engines |
 | 2026 | Master's thesis · Digital transformation for sustainable development in the Global South |
 | 2025 – 2026 | MSc International Business, AI & Data Analytics · NC State University / SKEMA, Raleigh |
 | 2025 | Assistant Key Account Manager · SITA Aero, aviation & travel technology |
@@ -52,7 +52,7 @@ Today, the chances you get in life still depend on where you were born. I believ
 
 **Strategy** · AI business strategy · AI use-case prioritisation · Value measurement & ROI · Market & stakeholder analysis · Research
 
-**AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · K-means clustering · Linear regression · pandas
+**AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · Claude Code · Gemini · Microsoft Copilot · n8n · Jira · Figma · Salesforce · K-means clustering · Linear regression · pandas
 
 **Delivery** · PMO · Project management · Agile/Scrum (certified) · Process & workflow redesign · Change management & AI enablement · Executive reporting
 
