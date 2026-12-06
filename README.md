@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">Any industry where business meets technology and the future is being shaped: AI, product, strategy, operations.</h3>
-<p align="center">Graduate programmes &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Spanish & German (A2)</p>
+<p align="center">Graduate programs &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Spanish & German (A2)</p>
 
 <p align="center">
   <a href="mailto:josephsbeiti@gmail.com?subject=Opportunity%20for%20Joseph"><img src="https://img.shields.io/badge/Email%20me-josephsbeiti%40gmail.com-006039?style=for-the-badge" alt="Email me"></a>
@@ -16,11 +16,11 @@
 
 ### Vision
 
-Today, the chances you get in life still depend on where you were born. I believe every child should start with equal chances, and that organisations and regions should **own their intelligence instead of renting it**: their data, their AI models, their infrastructure and their decisions.
+Today, the chances you get in life still depend on where you were born. I believe every child should start with equal chances, and that organizations and regions should **own their intelligence instead of renting it**: their data, their AI models, their infrastructure and their decisions.
 
 ### Now
 
-**Consultant in Digital Transformation** at Devoteam Digital Impulse, for Safran Aircraft Engines' IT department. Framing and leading the 2030 transformation program, designing 3 AI agents with engineers, developing the change management strategy for 640+ employees, and acting as PMO lead.
+**Consultant in Digital Transformation** at Devoteam Digital Impulse, for Safran Aircraft Engines' IT department. Framing the 2030 transformation program following the IT department's reorganization, designing 3 AI agents with engineers from ideation to implementation, developing the change management strategy for 640+ employees, and acting as PMO lead.
 
 
 ### Lab
@@ -50,9 +50,9 @@ Today, the chances you get in life still depend on where you were born. I believ
 <summary><b>Toolkit</b></summary>
 <br>
 
-**Strategy** · AI business strategy · AI use-case prioritisation · Value measurement & ROI · Market & stakeholder analysis · Research
+**Strategy** · AI business strategy · AI use-case prioritization · Value measurement & ROI · Market & stakeholder analysis · Research
 
-**AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · Claude Code · Gemini · Microsoft Copilot · n8n · Jira · Figma · Salesforce · K-means clustering · Linear regression · pandas
+**AI, Data & Tools** · AI agents & agentic workflows · Prompt engineering & LLMs · Generative AI (certified) · Google Cloud AI infrastructure · CI/CD for multi-agent systems · Responsible AI · Python · Excel & VBA · Power BI · Power Automate · Claude Code · Gemini · Microsoft Copilot · n8n · Salesforce · K-means clustering · Linear regression · pandas
 
 **Delivery** · PMO · Project management · Agile/Scrum (certified) · Process & workflow redesign · Change management & AI enablement · Executive reporting
 
