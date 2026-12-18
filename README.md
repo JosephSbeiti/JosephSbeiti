@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="mailto:josephsbeiti@gmail.com?subject=Opportunity%20for%20Joseph"><img src="header.svg" alt="Joseph Sbeiti · AI & Data · Digital Transformation · Let's talk" width="100%"></a>
+  <a href="mailto:amirsbeiti1@gmail.com?subject=Opportunity%20for%20Amir"><img src="header.svg" alt="Amir Joseph Sbeiti · AI & Data · Digital Transformation · Let's talk" width="100%"></a>
 </p>
 
 <h3 align="center">Any industry where business meets technology and the future is being shaped: AI, product, strategy, operations.</h3>
 <p align="center">Graduate programs &amp; junior roles · Available from 2027 · Open to relocation · English, French, Arabic · Spanish & German (A2)</p>
 
 <p align="center">
-  <a href="mailto:josephsbeiti@gmail.com?subject=Opportunity%20for%20Joseph"><img src="https://img.shields.io/badge/Email%20me-josephsbeiti%40gmail.com-006039?style=for-the-badge" alt="Email me"></a>
-  <a href="https://www.linkedin.com/in/joseph-sbeiti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:amirsbeiti1@gmail.com?subject=Opportunity%20for%20Amir"><img src="https://img.shields.io/badge/Email%20me-amirsbeiti1%40gmail.com-006039?style=for-the-badge" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/amir-joseph-sbeiti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="joseph_amir_sbeiti.pdf"><img src="https://img.shields.io/badge/CV-Download-0E0F0E?style=for-the-badge" alt="Download CV"></a>
   <a href="https://josephsbeiti.github.io"><img src="https://img.shields.io/badge/Website-Visit-A37E2C?style=for-the-badge" alt="Website"></a>
 </p>
